@@ -1,0 +1,9 @@
+let nombre = prompt("ingrese su nombre");
+alert("mi nombre es " + nombre);
+
+let nombre_usuario = prompt("Datos de la persona");
+console.log("mi nombre es" + nombre_usuario);
+
+const nombre_persona = prompt("ingrese su nombre completo");
+console.log("el nombre de usuario es:" + $(nombre_persona));
+
